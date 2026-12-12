@@ -51,6 +51,10 @@ python demo.py --real
   "marked unverified" after all 3 tools executed successfully
   (see `DEMO-TRANSCRIPT.txt`: tool_calls=3, tool_errors=0, brief written).
   Use `--real` with Portal/Ollama for a fully model-backed run.
+- A real model-backed run was done locally with Ollama +
+  Qwen2.5-1.5B-Instruct (CPU-only): structured tool calls verified,
+  full agent turn exercised; at ~4.2 tok/s the 3-tool turn did not
+  finish within ~10 min on this VM. Details: REAL-MODEL-RUN.md.
 - Fact extraction is regex-based (USD prizes, English dates, keyword
   signals); always verify on the official page before submitting.
 
